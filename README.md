@@ -33,14 +33,15 @@ The stack is composed of the following core services that I built:
    ```bash
    git clone [https://github.com/SalmaEasa/vprofile-Dockerized.git](https://github.com/SalmaEasa/vprofile-Dockerized.git)
    cd vprofile-Dockerized
-Run the Application: Since the images are already built and pushed, you can simply run:
+
+2. **Run the Application:**
+Since the images are already built and pushed, you can simply run:
 
 Bash
 docker compose up -d
 If you want to build the images locally from the Dockerfiles: docker compose up -d --build
 
-Verify the Status:
-
+3. **Verify the Status:**
 Bash
 docker compose ps
 Access the Application: Open your browser and navigate to: http://localhost
